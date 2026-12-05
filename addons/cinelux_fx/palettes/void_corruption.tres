@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="CineluxPalette" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://addons/cinelux_fx/core/cinelux_palette.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+body = Color(0.05, 0.03, 0.08, 0.96)
+edge = Color(1.0, 0.32, 0.58, 1.0)
+glow = Color(0.72, 0.14, 0.92, 1.0)
+smoke = Color(0.16, 0.06, 0.24, 0.65)
+light = Color(0.82, 0.2, 0.88, 1.0)
+emission = 2.3
