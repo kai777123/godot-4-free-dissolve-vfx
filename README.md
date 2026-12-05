@@ -99,6 +99,12 @@ If something breaks or you have a question, leave a comment on its itch page and
 Godot 4.4.1 and 4.7.2, each on Forward+, Mobile and Compatibility. Importing the project and running the demo gave no errors and no warnings.
 
 
+## Guides
+
+- [Dissolve to ash in Godot 4](https://kai777123.github.io/gennai-vfx/vfx/dissolve-to-ash-godot-4.html): with a demo that runs in the page.
+- [Why effects look different in Godot 4's Compatibility renderer and Web exports](https://kai777123.github.io/gennai-vfx/compatibility-renderer-vfx-godot-4.html): this sample runs on Forward+, Mobile and Compatibility, and this page shows what changes between them and why.
+- All guides and the full list of packs: [kai777123.github.io/gennai-vfx](https://kai777123.github.io/gennai-vfx/)
+
 ## License
 
 MIT, like everything in this repository: see [LICENSE](LICENSE). Use it in commercial or non-commercial projects, change it, ship it. `CREDITS.txt` lists where everything came from.
